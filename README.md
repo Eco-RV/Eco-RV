@@ -52,6 +52,9 @@ Full-stack software developer with 5 years of experience building and improving 
   <img src="https://img.shields.io/badge/Stellar-7D00FF?style=flat-square&logo=stellar&logoColor=white" alt="Stellar" />
   <img src="https://img.shields.io/badge/Soroban-7D00FF?style=flat-square&logo=stellar&logoColor=white" alt="Soroban" />
   <img src="https://img.shields.io/badge/Smart%20Contracts-363636?style=flat-square&logo=solidity&logoColor=white" alt="Smart contracts" />
+  <img src="https://img.shields.io/badge/Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white" alt="Elixir" />
+  <img src="https://img.shields.io/badge/Phoenix-FD4F00?style=flat-square&logo=phoenixframework&logoColor=white" alt="Phoenix" />
+  <img src="https://img.shields.io/badge/Cybersecurity-0F172A?style=flat-square&logo=owasp&logoColor=white" alt="Cybersecurity" />
 </p>
 
 ---
